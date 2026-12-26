@@ -130,10 +130,10 @@ Languages & Technologies: `Java`, `Spring Boot`, `Spring Cloud & Alibaba`, `Naco
 <!-- productive-box start -->
 #### <a href="https://gist.github.com/f5eada56197da823b4cac1050a267745" target="_blank">我通常在夜晚工作 🦉</a>
 ```text
-🌞 早晨     70 commits  ███░░░░░░░░░░░░░░░░░░  14.5%
+🌞 早晨     68 commits  ██▉░░░░░░░░░░░░░░░░░░  14.1%
 🌆 白天     72 commits  ███▏░░░░░░░░░░░░░░░░░  14.9%
 🌃 晚上     82 commits  ███▌░░░░░░░░░░░░░░░░░  17.0%
-🌙 深夜    259 commits  ███████████▎░░░░░░░░░  53.6%
+🌙 深夜    261 commits  ███████████▎░░░░░░░░░  54.0%
 ```
 <!-- productive-box end -->
 
@@ -162,10 +162,10 @@ Oh my God!
 <!-- dog-box start -->
 #### <a href="https://gist.github.com/e85d2e5765110be1d8cfe57f2557a130" target="_blank">🐶 舔狗日记</a>
 ```text
-今天好开心啊，和你一起在峡谷嬉戏，打完一波团战之后看到你在打大龙，残血的我跳过去直接被龙爪拍死，但这一刻我觉得好浪漫，死在你的脚旁
-边，这是我离你最近的一次。
+昨天你把我拉黑了 我看着红色感叹号陷入了久久的沉思 我想这其中一定有什么含义 红色红色 我明白了 红色代表热情 你对我很热情 你想
+和我结婚 我愿意
 
-                                                                                            2026-12-26 星期六
+                                                                                            2026-12-27 星期日
 ```
 <!-- dog-box end -->
 
